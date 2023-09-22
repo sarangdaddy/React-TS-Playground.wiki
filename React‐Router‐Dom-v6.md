@@ -1,5 +1,3 @@
-# React-Router-Dom v6
-
 ## 1. createBrowserRouter
 
 - v6.4부터 사용되는 라우터 생성 함수.
