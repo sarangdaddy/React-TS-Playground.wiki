@@ -5,3 +5,4 @@
 ## [React Form Hook](https://github.com/sarangdaddy/React-TS-Playground/wiki/React-Form-Hook)
 ## [Recoil ‐ Start & Atoms](https://github.com/sarangdaddy/React-TS-Playground/wiki/Recoil-%E2%80%90-Start-&-Atoms)
 ## [Recoil - Selectors](https://github.com/sarangdaddy/React-TS-Playground/wiki/Recoil-%E2%80%90-Selectors)
+## [Framer Motion](https://github.com/sarangdaddy/React-TS-Playground/wiki/Framer-Motion)
